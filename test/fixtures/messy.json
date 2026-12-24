@@ -1,0 +1,15 @@
+{
+  "basics": { "name": "Alex Rivera", "email": "alex.rivera@example.com", "url": "alexrivera.example.com" },
+  "work": [
+    {
+      "name": "Northwind Fabrication",
+      "position": "Manufacturing Intern",
+      "startDate": "2019-05",
+      "endDate": "2019-08",
+      "highlights": [
+        "Responsible for the inspection of incoming parts",
+        "Manage a backlog of 30 open work orders, 50% of them late"
+      ]
+    }
+  ]
+}

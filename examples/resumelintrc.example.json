@@ -1,0 +1,9 @@
+{
+  "rules": {
+    "passive-voice": "off",
+    "bullet-length": ["warn", { "max": 180 }],
+    "number-ratio": ["warn", { "min": 0.5 }],
+    "buzzword": ["error", { "add": ["synergistic"], "ignore": ["guru"] }]
+  },
+  "ignorePaths": ["volunteer"]
+}

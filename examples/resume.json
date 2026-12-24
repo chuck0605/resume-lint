@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Alex Rivera",
+    "label": "Mechanical Engineering Student",
+    "email": "alex.rivera@example.com",
+    "phone": "(555) 010-0199",
+    "url": "alexrivera.example.com",
+    "summary": "Mechanical engineering student who builds fixtures, test rigs, and small web tools.",
+    "location": { "city": "Raleigh", "region": "NC", "countryCode": "US" },
+    "profiles": [
+      { "network": "LinkedIn", "username": "alexrivera", "url": "https://www.linkedin.com/in/alexrivera" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Northwind Fabrication",
+      "position": "Manufacturing Intern",
+      "startDate": "2025-05",
+      "endDate": "2025-08",
+      "highlights": [
+        "Responsible for the inspection of incoming parts on a daily basis",
+        "Redesigned a drill fixture in SolidWorks, cutting setup time from 14 minutes to 5",
+        "Manage a backlog of 30 open work orders with the shift lead",
+        "Utilized various measurement tools in order to check tolerances.",
+        "Worked on the the new labeling station"
+      ]
+    },
+    {
+      "name": "Riverbend Makerspace",
+      "position": "Shop Assistant",
+      "startDate": "2024-09",
+      "highlights": [
+        "Train new members on the laser cutter and the 3D printers",
+        "Wrote a checkout guide that was used by every new member",
+        "Team player who is passionate about helping others",
+        "Managing the filament inventory"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Belt-Driven Lift",
+      "startDate": "2025-01",
+      "endDate": "May 2025",
+      "highlights": [
+        "Designed a belt-driven lift rated for 75 lb",
+        "Designed the motor mount and the frame",
+        "Designed a test plan and ran 40 load cycles without a failure"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "area": "Mechanical Engineering",
+      "studyType": "B.S.",
+      "startDate": "2024-08",
+      "endDate": "2028-05"
+    }
+  ],
+  "skills": [
+    { "name": "CAD", "keywords": ["SolidWorks", "AutoCAD"] },
+    { "name": "Shop", "keywords": ["Laser cutting", "3D printing", "Manual mill"] }
+  ]
+}

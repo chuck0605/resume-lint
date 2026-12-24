@@ -1,0 +1,41 @@
+{
+  "name": "resume-lint",
+  "version": "0.1.0",
+  "description": "A linter for resume wording. Catches weak bullets, mixed tense, filler, missing numbers, and broken dates in JSON Resume, LaTeX, and Markdown.",
+  "keywords": [
+    "resume",
+    "cv",
+    "lint",
+    "linter",
+    "jsonresume",
+    "json-resume",
+    "latex",
+    "career",
+    "cli"
+  ],
+  "homepage": "https://github.com/chuck0605/resume-lint#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chuck0605/resume-lint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chuck0605/resume-lint/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": {
+    "resume-lint": "bin/resume-lint.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint:example": "node bin/resume-lint.js examples/resume.json"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "rules": {
+    "weak-opener": "off",
+    "contact-format": "warn"
+  }
+}

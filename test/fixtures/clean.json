@@ -1,0 +1,23 @@
+{
+  "basics": {
+    "name": "Alex Rivera",
+    "email": "alex.rivera@example.com",
+    "url": "https://alexrivera.example.com",
+    "summary": "Mechanical engineering student who builds fixtures and test rigs."
+  },
+  "work": [
+    {
+      "name": "Northwind Fabrication",
+      "position": "Manufacturing Intern",
+      "startDate": "2019-05",
+      "endDate": "2019-08",
+      "highlights": [
+        "Redesigned a drill fixture, cutting setup time from 14 minutes to 5",
+        "Inspected 200 incoming parts a week against drawings"
+      ]
+    }
+  ],
+  "education": [
+    { "institution": "State University", "area": "Mechanical Engineering", "studyType": "B.S.", "startDate": "2018-08", "endDate": "2022-05" }
+  ]
+}
